@@ -18,9 +18,8 @@ Docker Image for WAS Liberty(s390x) is available on docker hub, which can be use
 
         unzip /<src_root>/DefaultServletEngine.zip
 
-#### 3:	Start a container using the WAS Liberty image pulled above	
-1.  The container is to be started in the background with the HTTP and HTTPS ports mapped to 80 and 443 respectively. Also, mount Sample1 .WAR file in the dropins directory.
+3. Start a container using the WAS Liberty image pulled above. The container is to be started in the background with the HTTP and HTTPS ports mapped to 80 and 443 respectively. Also, mount Sample1 .WAR file in the dropins directory.
 
         docker run -d -p 80:9080 -p 443:9443 -v /<src_root>/DefaultServletEngine/dropins/Sample1.war:/config/dropins/Sample1.war   s390x/websphere-liberty:javaee7
 
-2. When the server is started, you can browse to `http://<host-ip>/Sample1/SimpleServlet`
+4. When the server is started, you can browse to `http://<host-ip>/Sample1/SimpleServlet`

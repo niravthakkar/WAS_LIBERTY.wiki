@@ -2,7 +2,7 @@
 
 WebSphere Liberty is a fast, dynamic, easy-to-use Java EE application server. Ideal for developers but also ready for production, on-premise or in the cloud.
 
-Docker Image for WAS Liberty(s390x) is available on docker hub.
+Docker Image for WAS Liberty(s390x) is available on docker hub, which can be used to run the required application
 
 #### 1. Pull WebSphere Liberty image
 	docker pull s390x/websphere-liberty:javaee7

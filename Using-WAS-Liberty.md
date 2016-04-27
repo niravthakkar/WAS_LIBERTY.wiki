@@ -7,7 +7,7 @@ Docker Image for WAS Liberty(s390x) is available on docker hub, which can be use
 #### 1. Pull WebSphere Liberty image
 	docker pull s390x/websphere-liberty:javaee7
 
-#### 2. Following steps are used to Run a sample application on WAS Liberty
+#### 2. Following steps can be used to run a sample application on WAS Liberty
 
 1. Get the DefaultServletEngine
 
